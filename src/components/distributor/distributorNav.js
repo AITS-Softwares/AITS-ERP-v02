@@ -17,7 +17,7 @@ export const distributorNavGroups = [
     items: [
       { label: "Products", href: "/distributor/products", icon: FiBox },
       { label: "Orders", href: "/distributor/orders", icon: FiPackage },
-      { label: "Stock", href: "/distributor/stock", icon: FiClipboard },
+      { label: "Stock Ledger", href: "/distributor/stock", icon: FiClipboard },
       { label: "Finance & Invoices", href: "/distributor/finance", icon: FiCreditCard },
       { label: "Credit Notes", href: "/distributor/credit-notes", icon: FiCreditCard },
     ],
@@ -37,7 +37,7 @@ export const distributorMobileNav = [
   { label: "Home", href: "/distributor", icon: FiGrid },
   { label: "Products", href: "/distributor/products", icon: FiBox },
   { label: "Orders", href: "/distributor/orders", icon: FiPackage },
-  { label: "Stock", href: "/distributor/stock", icon: FiClipboard },
+  { label: "Stock Ledger", href: "/distributor/stock", icon: FiClipboard },
   { label: "Finance", href: "/distributor/finance", icon: FiCreditCard },
   { label: "Profile", href: "/distributor/profile", icon: FiUser },
 ];
@@ -53,7 +53,7 @@ const distributorRouteLabels = {
   orders: "Orders",
   products: "Products",
   profile: "Profile",
-  stock: "Stock",
+  stock: "Stock Ledger",
 };
 
 const distributorDetailTitles = {

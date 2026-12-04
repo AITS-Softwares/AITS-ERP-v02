@@ -8,7 +8,7 @@ import { ActionLink, Badge, EmptyStateNote, PageIntro, Surface } from "@/compone
 import { getStoredDistributorToken } from "@/lib/distributorClientSession";
 
 const PAGE_SIZE = 20;
-function productMeta(product) { const label = product.stock || "Stock checked on detail"; return { stockLabel: label, stockTone: label === "Stock checked on detail" ? "blue" : Number(String(label).replace(/[^\d.-]/g, "")) <= 0 ? "amber" : "green" }; }
+function productMeta(product) { const qty = product.availableQty; const label = qty === null || qty === undefined ? "Unit 3 stock pending" : `${qty} available in Unit 3`; return { stockLabel: label, stockTone: qty === null || qty === undefined ? "blue" : Number(qty) <= 0 ? "amber" : "green" }; }
 function ProductThumb({ product }) { return product.imageUrl ? <img src={product.imageUrl} alt="" className="h-9 w-9 rounded-md border border-slate-200 object-cover" /> : <span className="flex h-9 w-9 items-center justify-center rounded-md bg-slate-100 text-xs font-bold text-slate-500">{(product.itemName || product.itemCode || "?").slice(0, 1).toUpperCase()}</span>; }
 
 export default function DistributorProductsPage() {
@@ -34,7 +34,7 @@ export default function DistributorProductsPage() {
   const products = catalogue.items || [], total = catalogue.total || 0, pageCount = Math.max(1, Math.ceil(total / PAGE_SIZE));
 
   return <div className="space-y-6">
-    <PageIntro eyebrow="Products" title="Products and price discovery" description="The catalogue is paged from the server, so every ERPNext Item remains available without loading the full catalogue into your device." />
+    <PageIntro eyebrow="Products" title="Unit 3 finished goods" description="Shows enabled, saleable ERPNext Finished Goods from Unit-3 Gundale only when available quantity is greater than zero." />
     <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between"><div className="min-w-0 flex-1"><DistributorListFilters query={query} onQueryChange={setQuery} placeholder="Search by item code, item name, or group" filterLabel="All item groups" filterValue={category} onFilterChange={setCategory} filterOptions={catalogue.categories || []} /></div><div className="flex items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-3 py-2 shadow-sm"><span className="text-sm font-medium text-slate-500">{total} products</span><div className="flex rounded-xl bg-slate-100 p-1"><button type="button" title="List view" onClick={() => setView("list")} className={`rounded-lg p-2 ${view === "list" ? "bg-white text-[#105B92] shadow-sm" : "text-slate-500"}`}><FiList /></button><button type="button" title="Tile view" onClick={() => setView("grid")} className={`rounded-lg p-2 ${view === "grid" ? "bg-white text-[#105B92] shadow-sm" : "text-slate-500"}`}><FiGrid /></button></div></div></div>
     {error ? <Surface className="p-5 text-sm text-rose-600">{error}</Surface> : null}
     {loading ? <Surface className="p-8 text-center text-sm text-slate-500">Loading catalogue...</Surface> : null}

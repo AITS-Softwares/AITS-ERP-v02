@@ -289,7 +289,7 @@ export function DistributorOtpPreview() {
       ) : (
         <InputField label="Mobile number" value={phone} onChange={handleFieldChange(setPhone)} placeholder="+91 98765 43210" />
       )}
-      <InputField label="Distributor code" value={code} onChange={handleFieldChange(setCode)} placeholder="Optional mapped code" />
+      <InputField label="Distributor code (Optional)" value={code} onChange={handleFieldChange(setCode)} placeholder="Optional mapped code" />
 
       {step === "verify" && !verified ? (
         <InputField label="OTP" value={otp} onChange={(e) => setOtp(e.target.value)} placeholder="Enter OTP" />
@@ -327,7 +327,7 @@ export function DistributorOtpPreview() {
 
       <StatePanel tone={verified ? "blue" : "slate"} title={verified ? "Login verified" : "Login status"} description={message} />
       {verified ? (
-        <Link href="/distributor" className="inline-flex w-full items-center justify-center rounded-2xl border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">
+        <Link href="/distributor" className="inline-flex w-full items-center justify-center rounded-2xl bg-[#105B92] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#0d4d7d]">
           Open distributor dashboard
         </Link>
       ) : null}
