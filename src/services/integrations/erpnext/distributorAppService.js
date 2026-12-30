@@ -125,6 +125,9 @@ function getDistributorCustomerCandidates(session) {
 }
 
 function buildCustomerOrFilters(doctype, customerDoc, session) {
+  if (session.strictCustomerMapping) {
+    return customerDoc?.name ? [[doctype, doctype === "Payment Entry" ? "party" : "customer", "=", customerDoc.name]] : [];
+  }
   const values = uniqueValues([
     customerDoc?.name,
     customerDoc?.customer_name,

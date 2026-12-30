@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 const actions = [
+  ["Excel upload", "Import distributor accounts and users from Excel or CSV, with a validation preview.", "/distributor/admin/bulk-management"],
   ["ERPNext connection", "Save the encrypted service connection used by the distributor product.", "/distributor/admin/setup"],
   ["Distributor accounts", "Fetch ERPNext Customers and create the local distributor mapping record.", "/distributor/admin/accounts"],
   ["Customer mapping", "Confirm the exact ERPNext Customer linked to each distributor.", "/distributor/admin/mapping"],

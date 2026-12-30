@@ -98,7 +98,7 @@ async function findERPNextCustomerByContact(config, { emailAddress = "", mobileN
   return null;
 }
 
-export async function resolveERPNextDistributorContext({ companyId, account, user, localCustomer = null }) {
+export async function resolveERPNextDistributorContext({ companyId, account, user, localCustomer = null, strictCustomerMapping = false }) {
   const connection = await resolveERPNextConnection({ companyId });
   if (!connection) return null;
 
@@ -115,6 +115,8 @@ export async function resolveERPNextDistributorContext({ companyId, account, use
       };
     }
   }
+
+  if (strictCustomerMapping) return { connection, config, customer: null };
 
   const candidates = buildAccountCandidates({ account, user, localCustomer });
   if (candidates.length) {
