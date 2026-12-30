@@ -160,7 +160,7 @@ export default function DistributorSetupPage() {
       {loading ? <div className="rounded-2xl border border-gray-200 bg-white px-4 py-6 text-sm text-gray-500">Loading setup...</div> : null}
 
       <section className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
-        <div className="flex items-start justify-between gap-4">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
           <div>
             <h2 className="text-lg font-semibold text-gray-900">ERPNext connection</h2>
             <p className="mt-1 text-sm text-gray-500">Save the base URL and API credentials for the distributor data sync.</p>
@@ -189,7 +189,7 @@ export default function DistributorSetupPage() {
       </section>
 
       <section className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
-        <div className="flex items-start justify-between gap-4">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
           <div>
             <h2 className="text-lg font-semibold text-gray-900">OTP delivery setup</h2>
             <p className="mt-1 text-sm text-gray-500">Save email OTP and mobile OTP credentials without editing code.</p>

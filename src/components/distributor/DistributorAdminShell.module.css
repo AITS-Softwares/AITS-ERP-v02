@@ -1,0 +1,23 @@
+@media (max-width: 639px) {
+  /* The reused administration pages already sit inside the shell's main padding. */
+  .content > :global(div.space-y-6) {
+    padding: 0;
+    min-width: 0;
+  }
+
+  .content :global(.overflow-x-auto) {
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .content :global(.overflow-x-auto) > table {
+    min-width: 36rem;
+  }
+
+  .content :global(input),
+  .content :global(select),
+  .content :global(textarea) {
+    min-width: 0;
+    max-width: 100%;
+  }
+}

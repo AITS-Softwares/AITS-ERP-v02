@@ -45,7 +45,7 @@ export default function DistributorOtpAdminPage() {
       {loading ? <div className="rounded-2xl border border-gray-200 bg-white px-4 py-6 text-sm text-gray-500">Loading OTP config...</div> : null}
 
       {config ? (
-        <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">
           <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
             <p className="text-sm text-gray-500">Email OTP</p>
             <p className={`mt-2 text-xl font-semibold ${config.channels?.email?.ready ? "text-emerald-700" : "text-amber-700"}`}>{config.channels?.email?.ready ? "Ready" : "Missing setup"}</p>

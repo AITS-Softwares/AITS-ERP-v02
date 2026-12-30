@@ -17,7 +17,7 @@ export function Badge({ children, tone = "blue" }) {
 }
 
 export function Surface({ children, className = "" }) {
-  return <section className={cx("rounded-3xl border border-slate-200 bg-white shadow-sm", className)}>{children}</section>;
+  return <section className={cx("min-w-0 rounded-3xl border border-slate-200 bg-white shadow-sm", className)}>{children}</section>;
 }
 
 export function PageIntro({ eyebrow, title, description, actions }) {

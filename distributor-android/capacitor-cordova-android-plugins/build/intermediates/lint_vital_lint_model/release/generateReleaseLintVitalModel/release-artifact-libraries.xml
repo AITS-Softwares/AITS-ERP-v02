@@ -1,0 +1,15 @@
+<libraries>
+  <library
+      name="org.apache.cordova:framework:10.1.1@aar"
+      jars="C:\Users\ANURAJ\.gradle\caches\8.11.1\transforms\1684f9ee58db97dc3c9598ebbc48c3f5\transformed\framework-10.1.1\jars\classes.jar"
+      resolved="org.apache.cordova:framework:10.1.1"
+      folder="C:\Users\ANURAJ\.gradle\caches\8.11.1\transforms\1684f9ee58db97dc3c9598ebbc48c3f5\transformed\framework-10.1.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+</libraries>

@@ -210,7 +210,7 @@ export default function DistributorOperationsPage() {
         </p>
       </div>
 
-      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-5">
+      <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-5">
         <StatCard label="Total" value={allCount} note="All distributor workflow records" />
         <StatCard label="Complaints" value={summary.complaints || 0} note="Invoice-linked issues" />
         <StatCard label="Stock Requests" value={summary.materialRequests || 0} note="Material request submissions" />

@@ -56,7 +56,7 @@ export default function DistributorSyncLogsPage() {
         </p>
       </div>
 
-      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-5">
+      <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-5">
         <StatCard label="Total" value={summary.total || 0} />
         <StatCard label="Synced" value={summary.synced || 0} />
         <StatCard label="Failed" value={summary.failed || 0} />

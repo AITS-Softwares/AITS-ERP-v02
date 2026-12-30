@@ -1,0 +1,14 @@
+<dependencies>
+  <compile
+      roots="org.apache.cordova:framework:10.1.1@aar">
+    <dependency
+        name="org.apache.cordova:framework:10.1.1@aar"
+        simpleName="org.apache.cordova:framework"/>
+  </compile>
+  <package
+      roots="org.apache.cordova:framework:10.1.1@aar">
+    <dependency
+        name="org.apache.cordova:framework:10.1.1@aar"
+        simpleName="org.apache.cordova:framework"/>
+  </package>
+</dependencies>

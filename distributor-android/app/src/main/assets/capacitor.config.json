@@ -1,0 +1,6 @@
+{
+  "appId": "com.pankajal.distributor",
+  "appName": "Distributor App",
+  "webDir": "out",
+  "server": { "url": "https://distributor-app-vcipl.vercel.app/distributor/signin", "cleartext": false }
+}
